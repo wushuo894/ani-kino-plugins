@@ -1,7 +1,7 @@
 {
   "id": "ani-kino-plugin-fnos",
   "name": "飞牛影视 (fnOS)",
-  "version": "1.0.14",
+  "version": "1.0.15",
   "minVersion": "1.0.4",
   "supportsServer": false,
   "author": "wushuo894",
